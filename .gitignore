@@ -1,0 +1,64 @@
+
+# ==========================================
+# VULNSCOPE - GIT IGNORE
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Generated reports
+reports/pdf/*
+!reports/pdf/.gitkeep
+
+reports/csv/*
+!reports/csv/.gitkeep
+
+# Application logs
+logs/*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Local user settings (contains machine-specific paths)
+settings/user_settings.json
+
+# SQLite temporary journal files
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Extra log files
+logs/*
+!logs/.gitkeep
